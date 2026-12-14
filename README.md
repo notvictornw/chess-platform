@@ -14,6 +14,7 @@
 </p>
 
 <p align="center">
+  <a href="https://notvictornw.github.io/chess-platform/"><strong>🌐 Live Demo</strong></a> •
   <a href="#-features">Features</a> •
   <a href="#-quick-start">Quick Start</a> •
   <a href="#-engine">Engine</a> •
@@ -145,6 +146,8 @@ pnpm build
 | **Cloudflare Pages** | `pnpm build` | `dist` |
 | **Vercel** | `pnpm build` | `dist` |
 | **Netlify** | `pnpm build` | `dist` |
+
+> **GitHub Pages (this repo):** a workflow is included at `.github/workflows/deploy-pages.yml`. Push to `main` (or run it manually) and GitHub Pages will publish `dist/` automatically.
 
 It also works on any static hosting provider (Render, Firebase Hosting, GitLab Pages, Azure Static Web Apps, AWS S3 + CloudFront, DigitalOcean App Platform, etc.).
 
